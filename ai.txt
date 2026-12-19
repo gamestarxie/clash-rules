@@ -11,7 +11,6 @@ payload:
   #- DOMAIN,aicode.googleapis.com
   #- DOMAIN-SUFFIX,antigravity-unleash.goog
   #- DOMAIN-SUFFIX,one.google.com
-  - DOMAIN-SUFFIX,aistudio.google.com
 
   # ================= Anthropic =================
   # Anthropic & Claude 核心域名
